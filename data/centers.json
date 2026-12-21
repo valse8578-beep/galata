@@ -1,0 +1,83 @@
+[
+    {
+        "id": 1,
+        "country": "İtalya",
+        "provider": "iDATA",
+        "city": "İstanbul (Altunizade)",
+        "status": "closed",
+        "note": "Turistik ve ticari slotlar aktif.",
+        "updated_at": "2026-12-21 11:45"
+    },
+    {
+        "id": 2,
+        "country": "Almanya",
+        "provider": "iDATA",
+        "city": "İstanbul (Gayrettepe)",
+        "status": "limited",
+        "note": "Sabah saatlerinde sınırlı açılış.",
+        "updated_at": "2026-12-21 11:30"
+    },
+    {
+        "id": 3,
+        "country": "Fransa",
+        "provider": "VFS Global",
+        "city": "İstanbul (Beyoğlu)",
+        "status": "open",
+        "note": "Kısa süreli başvurular açık.",
+        "updated_at": "2026-12-21 11:30"
+    },
+    {
+        "id": 4,
+        "country": "Hollanda",
+        "provider": "VFS Global",
+        "city": "Ankara (Çankaya)",
+        "status": "closed",
+        "note": "Slot bekleniyor.",
+        "updated_at": "2026-12-21 11:30"
+    },
+    {
+        "id": 5,
+        "country": "Yunanistan",
+        "provider": "Kosmos Vize",
+        "city": "İzmir (Konak)",
+        "status": "open",
+        "note": "Normal akış devam ediyor.",
+        "updated_at": "2026-12-21 11:30"
+    },
+    {
+        "id": 6,
+        "country": "İspanya",
+        "provider": "BLS International",
+        "city": "İstanbul (Harbiye)",
+        "status": "limited",
+        "note": "VIP randevu mevcut.",
+        "updated_at": "2026-12-21 11:30"
+    },
+    {
+        "id": 7,
+        "country": "İngiltere",
+        "provider": "TLScontact",
+        "city": "İstanbul (Levent)",
+        "status": "open",
+        "note": "Tüm kategoriler açık.",
+        "updated_at": "2026-12-21 11:30"
+    },
+    {
+        "id": 8,
+        "country": "ABD",
+        "provider": "Büyükelçilik \/ Konsolosluk",
+        "city": "Ankara",
+        "status": "limited",
+        "note": "Erken tarih takibi yapılıyor.",
+        "updated_at": "2026-12-21 11:30"
+    },
+    {
+        "id": 9,
+        "country": "Kanada",
+        "provider": "VFS Global",
+        "city": "İstanbul (Harbiye)",
+        "status": "open",
+        "note": "Biyometri randevuları açık.",
+        "updated_at": "2026-12-21 11:30"
+    }
+]

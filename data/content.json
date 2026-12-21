@@ -1,0 +1,84 @@
+{
+    "services": [
+        {
+            "id": 1,
+            "icon": "fa-earth-europe",
+            "title": "Schengen Vizesi",
+            "desc": "İtalya, Almanya, Fransa, Hollanda, İspanya ve Yunanistan başta olmak üzere tüm Schengen ülkeleri."
+        },
+        {
+            "id": 2,
+            "icon": "fa-crown",
+            "title": "İngiltere Vizesi",
+            "desc": "Standart ziyaretçi, eğitim ve uzun süreli başvurular için tercüme ve TLScontact randevu süreci."
+        },
+        {
+            "id": 3,
+            "icon": "fa-flag-usa",
+            "title": "ABD & Kanada Vizesi",
+            "desc": "DS-160 form doldurma, mülakat hazırlığı ve erken randevu tarihi takip hizmeti."
+        },
+        {
+            "id": 4,
+            "icon": "fa-briefcase",
+            "title": "Ticari & Fuar Vizeleri",
+            "desc": "Şirket çalışanları ve yöneticileri için toplu grup başvuruları ve kurumsal destek."
+        },
+        {
+            "id": 5,
+            "icon": "fa-graduation-cap",
+            "title": "Eğitim & Erasmus",
+            "desc": "Dil okulu, lisans ve yüksek lisans başvurularında sponsorluk evrakı ve vize dosyası."
+        },
+        {
+            "id": 6,
+            "icon": "fa-people-roof",
+            "title": "Aile \/ Grup Başvuruları",
+            "desc": "Aileler ve seyahat grupları için eş zamanlı randevu planlaması ve dosya koordinasyonu."
+        }
+    ],
+    "faqs": [
+        {
+            "id": 1,
+            "q": "Vize başvurusu ne kadar önceden yapılmalıdır?",
+            "a": "Seyahat tarihinizden en az 6-8 hafta önce başvuru sürecini başlatmanız önerilir. Yoğun dönemlerde randevu bulma süresi uzayabilir."
+        },
+        {
+            "id": 2,
+            "q": "Randevu bulma süreci nasıl işliyor?",
+            "a": "Evrak hazırlığınız paralel olarak yürütülürken uzman ekibimiz iDATA, VFS Global, Kosmos, BLS ve TLScontact takvimlerini düzenli kontrol ederek uygun slotu rezerve eder."
+        },
+        {
+            "id": 3,
+            "q": "Ailece başvurursak aynı güne randevu alabilir miyiz?",
+            "a": "Evet, yönetim sistemimizde aile ve grup dosyaları tek grup kodu altında birleştirilerek eş zamanlı randevu planlanır."
+        },
+        {
+            "id": 4,
+            "q": "Pasaport geçerlilik süresi ne kadar olmalıdır?",
+            "a": "Planlanan dönüş tarihinden itibaren en az 6 ay geçerli ve en az 2 boş sayfası olan pasaport gerekmektedir."
+        },
+        {
+            "id": 5,
+            "q": "Vize reddi durumunda tekrar başvuru yapılabilir mi?",
+            "a": "Red gerekçesi detaylı analiz edilerek eksik veya zayıf noktalar giderildikten sonra yeni bir dosya ile başvuru yapılabilir."
+        }
+    ],
+    "pages": {
+        "hakkimizda": {
+            "title": "Hakkımızda",
+            "subtitle": "Şeffaf, hızlı ve güvenilir vize danışmanlığı.",
+            "body": "VizeGalata, bireysel ve kurumsal başvurularda modern operasyon takip yazılımı ile uzman danışmanlık deneyimini birleştirir. Tüm müşteri dosyaları aşama bazlı takip edilir, hiçbir randevu ve evrak detayı gözden kaçırılmaz.\n\nİstanbul merkezli ekibimiz Türkiye genelindeki tüm başvuru merkezleri (iDATA, VFS Global, Kosmos, BLS, TLScontact) için aktif süreç yönetimi sağlamaktadır."
+        },
+        "kvkk": {
+            "title": "KVKK Aydınlatma Metni",
+            "subtitle": "6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında bilgilendirme.",
+            "body": "Kişisel verileriniz yalnızca vize danışmanlığı ve randevu süreçlerinin yürütülmesi amacıyla, yetkilendirilmiş personel erişimi ile güvenli ortamda işlenmektedir."
+        },
+        "gizlilik": {
+            "title": "Gizlilik Politikası",
+            "subtitle": "Veri güvenliği ve çerez politikamız.",
+            "body": "VizeGalata web sitesi ve operasyon paneli, oturum güvenliği için yalnızca zorunlu teknik çerezleri kullanır. Verileriniz üçüncü şahıslarla izinsiz paylaşılmaz."
+        }
+    }
+}

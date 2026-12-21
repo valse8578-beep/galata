@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "name": "Merve Çelik",
+        "email": "merve.celik@example.com",
+        "phone": "0530 111 22 44",
+        "subject": "İtalya Schengen Randevusu",
+        "message": "Şubat ayı için eşimle birlikte İtalya turistik vize başvurusu yapmak istiyoruz. Ücret ve evrak listesi paylaşabilir misiniz?",
+        "is_read": false,
+        "created_at": "2026-12-21 05:30"
+    }
+]

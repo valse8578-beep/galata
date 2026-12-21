@@ -1,0 +1,42 @@
+[
+    {
+        "id": "179784183262",
+        "user_id": 1,
+        "username": "admin",
+        "action": "yedek_aldi",
+        "target_table": "system",
+        "target_id": null,
+        "details": "{\"format\":\"json\"}",
+        "created_at": "2026-12-21 11:30:32"
+    },
+    {
+        "id": "179784182249",
+        "user_id": 1,
+        "username": "admin",
+        "action": "csv_indirdi",
+        "target_table": "clients",
+        "target_id": null,
+        "details": "{\"count\":6}",
+        "created_at": "2026-12-21 11:30:22"
+    },
+    {
+        "id": "179784181564",
+        "user_id": 1,
+        "username": "admin",
+        "action": "csv_indirdi",
+        "target_table": "clients",
+        "target_id": null,
+        "details": "{\"count\":6}",
+        "created_at": "2026-12-21 11:30:15"
+    },
+    {
+        "id": "179784181123",
+        "user_id": 1,
+        "username": "admin",
+        "action": "yedek_aldi",
+        "target_table": "system",
+        "target_id": null,
+        "details": "{\"format\":\"json\"}",
+        "created_at": "2026-12-21 11:30:11"
+    }
+]

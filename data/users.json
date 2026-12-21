@@ -1,0 +1,77 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "full_name": "Sistem Yöneticisi",
+        "email": "admin@vizegalata.com",
+        "role": "admin",
+        "active": true,
+        "permissions": [
+            "client_create",
+            "client_edit",
+            "client_delete",
+            "doc_upload",
+            "queue_claim",
+            "center_manage",
+            "messages_manage",
+            "cms_manage",
+            "users_manage",
+            "settings_manage"
+        ],
+        "password_hash": "$2y$12$CQy37URMS4gU70uW3u6\/O.VVdGAj87eS8cs8x.coEDx8xM\/VV9Ry6",
+        "created_at": "2026-12-21 11:30:07",
+        "last_login": null
+    },
+    {
+        "id": 2,
+        "username": "mehmet",
+        "full_name": "Mehmet Esen",
+        "email": "mehmet@vizegalata.com",
+        "role": "personel",
+        "active": true,
+        "permissions": [
+            "client_create",
+            "client_edit",
+            "doc_upload",
+            "queue_claim",
+            "messages_manage"
+        ],
+        "password_hash": "$2y$12$ITZsdP33pjsBM18\/1Mv\/8OCHsWzRwvUWhYCHOnt\/uduRe4qAsGBjm",
+        "created_at": "2026-12-21 11:30:07",
+        "last_login": null
+    },
+    {
+        "id": 3,
+        "username": "TEST",
+        "full_name": "Mehmet",
+        "email": "valsexdd@gmail.com",
+        "role": "personel",
+        "active": true,
+        "permissions": [
+            "client_create",
+            "client_edit",
+            "doc_upload",
+            "queue_claim"
+        ],
+        "password_hash": "$2y$12$A90aRcCZ8gk1ZPmipE.5KO\/5UmS9uAtTNvF2onQ0N\/f9QKe1mxgsa",
+        "created_at": "2026-12-21 11:40:13",
+        "last_login": null
+    },
+    {
+        "id": 4,
+        "username": "esen",
+        "full_name": "Mehmet",
+        "email": "",
+        "role": "personel",
+        "active": true,
+        "permissions": [
+            "client_create",
+            "client_edit",
+            "doc_upload",
+            "queue_claim"
+        ],
+        "password_hash": "$2y$12$OKruAtZwKrmmwRUOotjYEuYxuPV2MZsKPndFZn0Em6RN6nx7K7W8m",
+        "created_at": "2026-12-21 11:45:06",
+        "last_login": "2026-12-21 11:45:14"
+    }
+]
